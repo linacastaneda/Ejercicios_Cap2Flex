@@ -1,0 +1,2 @@
+Esta es una línea del segundo archivo.
+Fin del archivo incluido.

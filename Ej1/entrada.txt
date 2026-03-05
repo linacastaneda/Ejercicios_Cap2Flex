@@ -1,0 +1,3 @@
+Inicio del archivo principal.
+#include "archivo2.txt"
+Regreso al archivo principal.
